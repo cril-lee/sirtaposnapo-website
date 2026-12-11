@@ -404,3 +404,57 @@ footer {
 .cards .wide {
     grid-column: 1 / -1;
 }
+
+/* STREAM REPORT IMPROVEMENTS */
+
+/* Better spacing for report cards */
+#report .card {
+    line-height: 1.7;
+    padding: 30px;
+}
+
+/* Make feedback points easier to read */
+#report .card ul {
+    padding-left: 22px;
+    margin-top: 15px;
+}
+
+#report .card li {
+    margin-bottom: 12px;
+}
+
+/* Highlight important feedback */
+#report .card li b {
+    color: #625a9b;
+}
+
+/* Team Contributions */
+#report .wide {
+    grid-column: 1 / -1;
+}
+
+#report .wide p {
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* Improve headings */
+#report .card h2 {
+    margin-bottom: 15px;
+    color: #514b80;
+}
+
+/* Make report cards responsive */
+@media (max-width: 700px) {
+    #report .cards {
+        grid-template-columns: 1fr;
+    }
+
+    #report .wide {
+        grid-column: auto;
+    }
+
+    #report .card {
+        padding: 22px;
+    }
+}
